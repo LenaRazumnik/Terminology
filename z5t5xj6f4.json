@@ -1,0 +1,607 @@
+[
+  {
+    "cStatus": "0",
+    "pStatus": "1",
+    "dateStamp": "2019-04-07",
+    "tod": "",
+    "domains": [
+      "$DOMAIN[Astronomy]"
+    ],
+    "desigs": [
+      {
+        "term": {
+          "lang": "en",
+          "wording": "eclipse",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[n]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "6"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "ga",
+          "wording": "urú",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nm]"
+              }
+            }
+          ],
+          "inflects": [
+            {
+              "label": "$INFLECTLABEL[gp]",
+              "text": "uraithe"
+            },
+            {
+              "label": "$INFLECTLABEL[gp]",
+              "text": "uruithe"
+            },
+            {
+              "label": "$INFLECTLABEL[gp]",
+              "text": "uruithe"
+            }
+          ],
+          "id": "5"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "de",
+          "wording": "Finsternis",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nf]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "4"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "de",
+          "wording": "Eklipse",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "7",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nf]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "3"
+        },
+        "accept": "$ACCEPTLABEL[obsolete]",
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "cs",
+          "wording": "zatmění",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nn]"
+              }
+            }
+          ],
+          "inflects": [
+            {
+              "label": "$INFLECTLABEL[pl]",
+              "text": "zatmění"
+            }
+          ],
+          "id": "2"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "ru",
+          "wording": "затмение",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nn]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "1"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      }
+    ],
+    "intros": {
+      "en": "",
+      "ga": "",
+      "de": "",
+      "cs": "",
+      "ru": ""
+    },
+    "definitions": [
+      {
+        "texts": {
+          "en": "An alignment of astronomical objects whereby one object comes between the observer (or notional observer) and another object, thus obscuring the latter. Especially, an alignment whereby a planetary object (for example, the Moon) comes between the Sun and another planetary object (for example, the Earth), resulting in a shadow being cast by the middle planetary object onto the other planetary object.",
+          "ga": "",
+          "de": "Die Verdunkelung oder das Verschwinden von Himmelskörpern wie Sonne oder Mond durch Überdeckung durch andere Körper.",
+          "cs": "",
+          "ru": ""
+        },
+        "sources": [
+          {
+            "id": "$SOURCE[Wikipedia]",
+            "lang": ""
+          }
+        ],
+        "domains": [],
+        "nonessential": "0"
+      }
+    ],
+    "examples": [],
+    "collections": []
+  },
+  {
+    "cStatus": "0",
+    "pStatus": "1",
+    "dateStamp": "2019-04-07",
+    "tod": "",
+    "domains": [
+      "$DOMAIN[Linguistics]"
+    ],
+    "desigs": [
+      {
+        "term": {
+          "lang": "en",
+          "wording": "eclipsis",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[n]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "7"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "ga",
+          "wording": "urú",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nm]"
+              }
+            }
+          ],
+          "inflects": [
+            {
+              "label": "$INFLECTLABEL[gp]",
+              "text": "uraithe"
+            },
+            {
+              "label": "$INFLECTLABEL[gp]",
+              "text": "uruithe"
+            },
+            {
+              "label": "$INFLECTLABEL[gp]",
+              "text": "uruithe"
+            }
+          ],
+          "id": "5"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "de",
+          "wording": "Eklipse",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "7",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nf]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "3"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      }
+    ],
+    "intros": {
+      "en": "",
+      "ga": "",
+      "de": "",
+      "cs": "",
+      "ru": ""
+    },
+    "definitions": [
+      {
+        "texts": {
+          "en": "In Celtic languages, a mutation of the initial sound of a word by which voiceless sounds become voiced, voiced stops become nasal consonants, and vowels acquire a prothetic nasal consonant.",
+          "ga": "",
+          "de": "Bestimmte Art der Anlautmutation in inselkeltischen Sprachen.",
+          "cs": "",
+          "ru": ""
+        },
+        "sources": [
+          {
+            "id": "$SOURCE[Wikipedia]",
+            "lang": ""
+          }
+        ],
+        "domains": [],
+        "nonessential": "0"
+      }
+    ],
+    "examples": [],
+    "collections": []
+  },
+  {
+    "cStatus": "0",
+    "pStatus": "1",
+    "dateStamp": "2019-04-07",
+    "tod": "",
+    "domains": [
+      "$DOMAIN[Astronomy]"
+    ],
+    "desigs": [
+      {
+        "term": {
+          "lang": "en",
+          "wording": "lunar eclipse",
+          "annots": [
+            {
+              "start": "7",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[n]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "12"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "ga",
+          "wording": "urú na gealaí",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "3",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nm]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "11"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "de",
+          "wording": "Mondfinsternis",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nf]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "10"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "cs",
+          "wording": "zatmění měsíce",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "7",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nn]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "9"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "ru",
+          "wording": "лунное затмение",
+          "annots": [
+            {
+              "start": "8",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nn]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "8"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      }
+    ],
+    "intros": {
+      "en": "",
+      "ga": "",
+      "de": "",
+      "cs": "",
+      "ru": ""
+    },
+    "definitions": [
+      {
+        "texts": {
+          "en": "A phenomenon occurring when the Earth casts a shadow over the Moon.",
+          "ga": "",
+          "de": "Ereignis, bei dem der Mond durch den Kernschatten der Erde wandert.",
+          "cs": "",
+          "ru": ""
+        },
+        "sources": [
+          {
+            "id": "$SOURCE[Wikipedia]",
+            "lang": ""
+          }
+        ],
+        "domains": [],
+        "nonessential": "0"
+      }
+    ],
+    "examples": [],
+    "collections": []
+  },
+  {
+    "cStatus": "0",
+    "pStatus": "1",
+    "dateStamp": "2019-04-07",
+    "tod": "",
+    "domains": [
+      "$DOMAIN[Astronomy]"
+    ],
+    "desigs": [
+      {
+        "term": {
+          "lang": "en",
+          "wording": "solar eclipse",
+          "annots": [
+            {
+              "start": "7",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[n]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "17"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "ga",
+          "wording": "urú na gréine",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "3",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nm]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "16"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "de",
+          "wording": "Sonnenfinsternis",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nf]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "15"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "cs",
+          "wording": "zatmění slunce",
+          "annots": [
+            {
+              "start": "1",
+              "stop": "7",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nn]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "14"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      },
+      {
+        "term": {
+          "lang": "ru",
+          "wording": "солнечное затмение",
+          "annots": [
+            {
+              "start": "11",
+              "stop": "0",
+              "label": {
+                "type": "posLabel",
+                "value": "$POSLABEL[nn]"
+              }
+            }
+          ],
+          "inflects": [],
+          "id": "13"
+        },
+        "accept": null,
+        "clarif": "",
+        "sources": [],
+        "nonessential": "0"
+      }
+    ],
+    "intros": {
+      "en": "",
+      "ga": "",
+      "de": "",
+      "cs": "",
+      "ru": ""
+    },
+    "definitions": [
+      {
+        "texts": {
+          "en": "A phenomenon occurring when the Moon passes between the Earth and the sun.",
+          "ga": "",
+          "de": "Ereignis, bei dem der Mond die Sonne verdunkelt.",
+          "cs": "",
+          "ru": ""
+        },
+        "sources": [
+          {
+            "id": "$SOURCE[Wikipedia]",
+            "lang": ""
+          }
+        ],
+        "domains": [],
+        "nonessential": "0"
+      }
+    ],
+    "examples": [],
+    "collections": []
+  }
+]
